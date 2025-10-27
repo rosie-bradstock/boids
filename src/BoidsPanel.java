@@ -15,9 +15,11 @@ public class BoidsPanel extends JPanel {
                 double dx = b.getPosition().x - currentBoid.getPosition().x;
                 double dy = b.getPosition().y - currentBoid.getPosition().y;
 
+                // Wrap around horizontally
                 if (dx > Constants.WIDTH / 2) dx -= Constants.WIDTH;
                 if (dx < -Constants.WIDTH / 2) dx += Constants.WIDTH;
 
+                // Wrap around vertically
                 if (dy > Constants.HEIGHT / 2) dy -= Constants.HEIGHT;
                 if (dy < -Constants.HEIGHT / 2) dy += Constants.HEIGHT;
 
